@@ -1,16 +1,16 @@
 class Pigeon < Formula
   desc "Email and Google Chat CLI — Gmail, Fastmail and Chat from your shell"
   homepage "https://github.com/serhiitroinin/pigeon"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/serhiitroinin/pigeon/releases/download/v0.3.0/pigeon-darwin-arm64.tar.gz"
-      sha256 "65b621f0a2228cdab7501ffeeb209335a01b9f75c2da35e2ab8dba96adb470f0"
+      url "https://github.com/serhiitroinin/pigeon/releases/download/v0.3.1/pigeon-darwin-arm64.tar.gz"
+      sha256 "6c8bb97b271c079ea63c32cbe07ef8913cc95e37eaf0b4e9852e6a7439120049"
     else
-      url "https://github.com/serhiitroinin/pigeon/releases/download/v0.3.0/pigeon-darwin-x64.tar.gz"
-      sha256 "c43f93fe8f0a0aba6fb06b84f8bb00bbc9310b1bf9b47e8d618c0ce4034eb95f"
+      url "https://github.com/serhiitroinin/pigeon/releases/download/v0.3.1/pigeon-darwin-x64.tar.gz"
+      sha256 "bf229e40c107914782f3efc905335f2341003df5aa890b82b5407bdc762a8141"
     end
   end
 
